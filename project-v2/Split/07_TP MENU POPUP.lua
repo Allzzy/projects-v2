@@ -1,0 +1,2 @@
+tpMenuGui = nil
+tpMenuOpen = false

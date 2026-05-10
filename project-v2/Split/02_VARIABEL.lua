@@ -1,0 +1,34 @@
+useDisplayName = false
+selectedPlayer = nil
+homeSlots = {}
+flyEnabled = false
+flySpeed = 50
+tpToolEnabled = false
+infiniteJumpEnabled = false
+goodmodeEnabled = false
+spectateEnabled = false
+isFollowing = false
+followConnection = nil
+noclipEnabled = false
+noclipConnection = nil
+spectateConnection = nil
+flyConnection = nil
+goodmodeConnection = nil
+infJumpConnection = nil
+flyToolEnabled = false
+spinEnabled = false
+spinSpeed = 50
+headlessEnabled = false
+noclipToolEnabled = false
+flyTool = nil
+spinTool = nil
+noclipTool = nil
+noclipToolConnection = nil
+jerkEnabled = false
+jerkTool = nil
+config = {}
+vdToggleBtnRefs = {}
+local wsSlider, jsSlider
+local playerInfoLabel
+local copyCoordBtn
+executorSavedScripts = {}

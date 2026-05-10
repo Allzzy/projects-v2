@@ -1,0 +1,1 @@
+-- Stub files untuk compat v1 → v2

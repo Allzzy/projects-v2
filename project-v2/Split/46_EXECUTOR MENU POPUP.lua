@@ -1,0 +1,2 @@
+executorMenuGui = nil
+executorMenuOpen = false
